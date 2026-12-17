@@ -1,9 +1,12 @@
-#Dirs
+# Dirs
 /vendor/
 /_others/
 src/Config/
 
-#Files
+# Files
 *.local
 codeception.yml
 *.lock
+
+# Bone
+bone.*
